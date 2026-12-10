@@ -5,13 +5,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Quernheim Bulls | Statistikportal</title>
+<link rel="icon" href="logo.jpg">
 
 <style>
 :root {
     --gold: #d4af37;
-    --black: #101010;
-    --card: #1c1c1c;
-    --border: #383124;
+    --background: #090909;
+    --card: #161616;
+    --border: #34302a;
+    --muted: #a0a0a0;
 }
 
 * {
@@ -20,120 +22,301 @@
 
 body {
     margin: 0;
-    background: var(--black);
+    background: var(--background);
     color: #ffffff;
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 header {
     text-align: center;
-    padding: 45px 20px;
-    background: linear-gradient(145deg, #080808, #242016);
-    border-bottom: 2px solid var(--gold);
+    padding: 30px 20px;
+    background: #000000;
+    border-bottom: 1px solid var(--gold);
+}
+
+.logo {
+    width: 145px;
+    height: 145px;
+    object-fit: contain;
 }
 
 header h1 {
     color: var(--gold);
-    font-size: clamp(30px, 6vw, 48px);
-    margin: 15px 0;
+    font-size: clamp(26px, 5vw, 46px);
     letter-spacing: 3px;
+    margin: 15px 0 8px;
 }
 
-header p {
-    color: #aaaaaa;
-    letter-spacing: 2px;
+.subtitle {
+    color: var(--muted);
     font-size: 13px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #111111;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    display: flex;
+    max-width: 1300px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+nav button {
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #bbbbbb;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+nav button:hover,
+nav button.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+    background: #1b1913;
 }
 
 main {
-    max-width: 1200px;
+    max-width: 1250px;
     margin: auto;
-    padding: 25px 20px;
+    padding: 30px 20px;
+    min-height: 60vh;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
 }
 
 h2 {
     color: var(--gold);
-    font-size: 22px;
+    font-size: 25px;
+    margin: 0 0 20px;
+}
+
+h3 {
+    color: var(--gold);
+    margin-top: 0;
+}
+
+.description {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--gold);
+    border-radius: 50%;
 }
 
 .stats {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 15px;
+    margin-bottom: 30px;
 }
 
 .stat {
-    background: var(--card);
+    background: linear-gradient(145deg, #1d1d1d, #121212);
     border: 1px solid var(--border);
+    border-top: 2px solid var(--gold);
     border-radius: 12px;
-    padding: 25px 10px;
+    padding: 25px 12px;
     text-align: center;
 }
 
 .stat strong {
     display: block;
-    font-size: 32px;
+    font-size: 36px;
     color: var(--gold);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .stat span {
     color: #bbbbbb;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.panel h3 {
+    font-size: 17px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.placeholder {
+    text-align: center;
+    padding: 30px 10px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--card);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background: #242016;
+    color: var(--gold);
+    text-align: left;
+    padding: 16px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
     font-size: 14px;
 }
 
-.menu {
+.empty {
+    text-align: center;
+    color: var(--muted);
+    padding: 35px;
+}
+
+.highlight-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
 }
 
-.tile {
+.highlight {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 25px;
+    padding: 25px 15px;
+    text-align: center;
 }
 
-.tile h3 {
+.highlight strong {
+    display: block;
+    font-size: 34px;
     color: var(--gold);
-    margin: 12px 0;
+    margin: 15px 0;
 }
 
-.tile p {
-    color: #aaaaaa;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-.symbol {
-    font-size: 30px;
+.highlight span {
+    color: var(--muted);
+    font-size: 13px;
 }
 
 .notice {
-    margin: 25px 0;
-    padding: 15px;
+    background: #191711;
     border-left: 3px solid var(--gold);
-    background: var(--card);
+    padding: 18px;
     color: #cccccc;
-    line-height: 1.5;
+    line-height: 1.6;
+    margin: 25px 0;
+    border-radius: 0 8px 8px 0;
 }
 
 footer {
     text-align: center;
-    padding: 30px 15px;
+    background: #050505;
     border-top: 1px solid var(--border);
-    color: #888888;
-    font-size: 13px;
+    padding: 30px 20px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+footer img {
+    width: 55px;
+    margin-bottom: 10px;
 }
 
 @media (max-width: 750px) {
+    header {
+        padding: 22px 10px;
+    }
+
+    .logo {
+        width: 110px;
+        height: 110px;
+    }
+
+    main {
+        padding: 22px 14px;
+    }
+
     .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .stat strong {
+        font-size: 30px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .menu {
-        grid-template-columns: 1fr;
+    nav button {
+        padding: 16px 14px;
+        font-size: 13px;
     }
 }
 </style>
@@ -142,96 +325,283 @@ footer {
 <body>
 
 <header>
-    <p>BV 21 STIFT QUERNHEIM</p>
-    <div style="font-size:50px;">🎯</div>
+    <img class="logo" src="logo.jpg" alt="Vereinslogo">
     <h1>QUERNHEIM BULLS</h1>
-    <p>STATISTIKPORTAL | SAISON 2026/27</p>
+    <div class="subtitle">
+        BV 21 STIFT QUERNHEIM<br>
+        STATISTIKPORTAL · SAISON 2026/27
+    </div>
 </header>
+
+<nav>
+    <div class="nav-inner">
+        <button data-page="dashboard" onclick="showPage('dashboard')">Dashboard</button>
+        <button data-page="gesamt" onclick="showPage('gesamt')">Gesamt</button>
+        <button data-page="einzel" onclick="showPage('einzel')">Einzel</button>
+        <button data-page="doppel" onclick="showPage('doppel')">Doppel</button>
+        <button data-page="bestleistungen" onclick="showPage('bestleistungen')">Bestleistungen</button>
+        <button data-page="spielberichte" onclick="showPage('spielberichte')">Spielberichte</button>
+        <button data-page="spielerprofile" onclick="showPage('spielerprofile')">Spielerprofile</button>
+    </div>
+</nav>
 
 <main>
 
+<section id="dashboard" class="page">
+
     <h2>Mannschaftsübersicht</h2>
 
+    <div class="status">
+        <span class="status-dot"></span>
+        Letzte Aktualisierung: Datenanbindung ausstehend
+    </div>
+
     <div class="stats">
-        <div class="stat">
-            <strong>–</strong>
-            <span>Spiele</span>
+        <div class="stat"><strong>–</strong><span>Spiele</span></div>
+        <div class="stat"><strong>–</strong><span>Siege</span></div>
+        <div class="stat"><strong>–</strong><span>Niederlagen</span></div>
+        <div class="stat"><strong>–</strong><span>Siegquote</span></div>
+        <div class="stat"><strong>–</strong><span>Sets gewonnen</span></div>
+        <div class="stat"><strong>–</strong><span>Sets verloren</span></div>
+        <div class="stat"><strong>–</strong><span>Legs gewonnen</span></div>
+        <div class="stat"><strong>–</strong><span>Legs verloren</span></div>
+    </div>
+
+    <h2>Top 5 Ranglisten</h2>
+
+    <div class="grid">
+        <div class="panel">
+            <h3>Einzel – Average</h3>
+            <div class="placeholder">Daten folgen</div>
         </div>
 
-        <div class="stat">
-            <strong>–</strong>
-            <span>Siege</span>
+        <div class="panel">
+            <h3>Doppel – Average</h3>
+            <div class="placeholder">Daten folgen</div>
         </div>
 
-        <div class="stat">
-            <strong>–</strong>
-            <span>Niederlagen</span>
+        <div class="panel">
+            <h3>Einzel – Siege</h3>
+            <div class="placeholder">Daten folgen</div>
         </div>
 
-        <div class="stat">
-            <strong>–</strong>
-            <span>Siegquote</span>
+        <div class="panel">
+            <h3>Doppel – Siege</h3>
+            <div class="placeholder">Daten folgen</div>
+        </div>
+
+        <div class="panel">
+            <h3>Gesamt – Siege</h3>
+            <div class="placeholder">Daten folgen</div>
+        </div>
+
+        <div class="panel">
+            <h3>Gesamt – Einsätze</h3>
+            <div class="placeholder">Daten folgen</div>
         </div>
     </div>
 
     <div class="notice">
-        Das Statistikportal befindet sich derzeit im Aufbau.
-        Die automatische Datenanbindung folgt.
+        Das Statistikportal befindet sich im Aufbau.
+        Die automatische Datenanbindung wird vorbereitet.
     </div>
 
-    <h2>Statistikbereiche</h2>
+</section>
 
-    <div class="menu">
+<section id="gesamt" class="page">
 
-        <div class="tile">
-            <div class="symbol">📊</div>
-            <h3>Dashboard</h3>
-            <p>Alle wichtigen Mannschaftsstatistiken auf einen Blick.</p>
-        </div>
+    <h2>Gesamtstatistik</h2>
+    <p class="description">Alle Spielerleistungen aus Liga und Ligapokal.</p>
 
-        <div class="tile">
-            <div class="symbol">👥</div>
-            <h3>Gesamtstatistik</h3>
-            <p>Übersicht über alle Spieler und ihre Leistungen.</p>
-        </div>
-
-        <div class="tile">
-            <div class="symbol">🎯</div>
-            <h3>Einzelstatistik</h3>
-            <p>Average, Siege, Niederlagen und Legs.</p>
-        </div>
-
-        <div class="tile">
-            <div class="symbol">🤝</div>
-            <h3>Doppelstatistik</h3>
-            <p>Persönliche Leistungen in Doppelbegegnungen.</p>
-        </div>
-
-        <div class="tile">
-            <div class="symbol">🏆</div>
-            <h3>Bestleistungen</h3>
-            <p>Highscores, Highfinishes, Shortgames und Bullfinishes.</p>
-        </div>
-
-        <div class="tile">
-            <div class="symbol">📋</div>
-            <h3>Spielberichte</h3>
-            <p>Alle Begegnungen aus Liga und Ligapokal.</p>
-        </div>
-
-        <div class="tile">
-            <div class="symbol">📈</div>
-            <h3>Spielerprofile</h3>
-            <p>Individuelle Statistiken und Leistungsentwicklung.</p>
-        </div>
-
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Spieler</th>
+                    <th>Spieltage</th>
+                    <th>Einzel</th>
+                    <th>Doppel</th>
+                    <th>Siege</th>
+                    <th>Niederlagen</th>
+                    <th>Siegquote</th>
+                    <th>Legdifferenz</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="8" class="empty">Daten folgen</td></tr>
+            </tbody>
+        </table>
     </div>
+
+</section>
+
+<section id="einzel" class="page">
+
+    <h2>Einzelstatistik</h2>
+    <p class="description">Persönliche Leistungen in Einzelbegegnungen.</p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Spieler</th>
+                    <th>Spiele</th>
+                    <th>Siege</th>
+                    <th>Niederlagen</th>
+                    <th>Siegquote</th>
+                    <th>Average</th>
+                    <th>Legs +</th>
+                    <th>Legs −</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="8" class="empty">Daten folgen</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<section id="doppel" class="page">
+
+    <h2>Doppelstatistik</h2>
+    <p class="description">Doppelleistungen pro Spieler. Der Average entspricht dem gemeinsamen Doppel-Average.</p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Spieler</th>
+                    <th>Spiele</th>
+                    <th>Siege</th>
+                    <th>Niederlagen</th>
+                    <th>Siegquote</th>
+                    <th>Average</th>
+                    <th>Legs +</th>
+                    <th>Legs −</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="8" class="empty">Daten folgen</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<section id="bestleistungen" class="page">
+
+    <h2>Bestleistungen</h2>
+
+    <div class="highlight-grid">
+        <div class="highlight">180er<strong>–</strong><span>Highscores</span></div>
+        <div class="highlight">100–177<strong>–</strong><span>Highscores</span></div>
+        <div class="highlight">Highfinishes<strong>–</strong><span>Gesamt</span></div>
+        <div class="highlight">Shortgames<strong>–</strong><span>Gesamt</span></div>
+        <div class="highlight">Bullfinishes<strong>–</strong><span>Gesamt</span></div>
+        <div class="highlight">Höchstes Finish<strong>–</strong><span>Bestleistung</span></div>
+    </div>
+
+    <div class="notice">
+        Die Verfügbarkeit einzelner Bestleistungskategorien
+        ist abhängig von den Daten bei 3K Darts.
+    </div>
+
+</section>
+
+<section id="spielberichte" class="page">
+
+    <h2>Spielberichte</h2>
+    <p class="description">Alle abgeschlossenen Mannschaftsspiele.</p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Datum</th>
+                    <th>Wettbewerb</th>
+                    <th>Gegner</th>
+                    <th>Heim / Auswärts</th>
+                    <th>Ergebnis</th>
+                    <th>Legs</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="6" class="empty">Daten folgen</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<section id="spielerprofile" class="page">
+
+    <h2>Spielerprofile</h2>
+
+    <div class="panel">
+        <h3>Persönliche Leistungsentwicklung</h3>
+        <div class="placeholder">
+            Hier entstehen die individuellen Spielerprofile
+            mit persönlichen Statistiken, Bestleistungen
+            und Average-Verläufen.
+        </div>
+    </div>
+
+</section>
 
 </main>
 
 <footer>
-    © 2026 Quernheim Bulls | BV 21 Stift Quernheim
+    <img src="logo.jpg" alt="Quernheim Bulls"><br>
+    QUERNHEIM BULLS<br>
+    BV 21 Stift Quernheim · Saison 2026/27<br>
+    <a href="https://github.com/quernheimbulls/quernheimbulls.github.io/settings">
+        🔒 Administration
+    </a>
+    <br>
+    © 2026 Quernheim Bulls
 </footer>
+
+<script>
+const pages = [
+    "dashboard",
+    "gesamt",
+    "einzel",
+    "doppel",
+    "bestleistungen",
+    "spielberichte",
+    "spielerprofile"
+];
+
+function showPage(name) {
+    if (!pages.includes(name)) {
+        name = "dashboard";
+    }
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.toggle("active", page.id === name);
+    });
+
+    document.querySelectorAll("nav button").forEach(button => {
+        button.classList.toggle(
+            "active",
+            button.dataset.page === name
+        );
+    });
+
+    if (location.hash !== "#" + name) {
+        location.hash = name;
+    }
+
+    window.scrollTo(0, 0);
+}
+
+window.addEventListener("hashchange", () => {
+    showPage(location.hash.substring(1));
+});
+
+showPage(location.hash.substring(1) || "dashboard");
+</script>
 
 </body>
 </html>
