@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quernheim Bulls | Statistikportal</title>
+
+<style>
+:root {
+    --gold: #d4af37;
+    --black: #101010;
+    --card: #1c1c1c;
+    --border: #383124;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--black);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 45px 20px;
+    background: linear-gradient(145deg, #080808, #242016);
+    border-bottom: 2px solid var(--gold);
+}
+
+header h1 {
+    color: var(--gold);
+    font-size: clamp(30px, 6vw, 48px);
+    margin: 15px 0;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #aaaaaa;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+h2 {
+    color: var(--gold);
+    font-size: 22px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.stat strong {
+    display: block;
+    font-size: 32px;
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.stat span {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.tile {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.tile h3 {
+    color: var(--gold);
+    margin: 12px 0;
+}
+
+.tile p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.symbol {
+    font-size: 30px;
+}
+
+.notice {
+    margin: 25px 0;
+    padding: 15px;
+    border-left: 3px solid var(--gold);
+    background: var(--card);
+    color: #cccccc;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 1px solid var(--border);
+    color: #888888;
+    font-size: 13px;
+}
+
+@media (max-width: 750px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <p>BV 21 STIFT QUERNHEIM</p>
+    <div style="font-size:50px;">🎯</div>
+    <h1>QUERNHEIM BULLS</h1>
+    <p>STATISTIKPORTAL | SAISON 2026/27</p>
+</header>
+
+<main>
+
+    <h2>Mannschaftsübersicht</h2>
+
+    <div class="stats">
+        <div class="stat">
+            <strong>–</strong>
+            <span>Spiele</span>
+        </div>
+
+        <div class="stat">
+            <strong>–</strong>
+            <span>Siege</span>
+        </div>
+
+        <div class="stat">
+            <strong>–</strong>
+            <span>Niederlagen</span>
+        </div>
+
+        <div class="stat">
+            <strong>–</strong>
+            <span>Siegquote</span>
+        </div>
+    </div>
+
+    <div class="notice">
+        Das Statistikportal befindet sich derzeit im Aufbau.
+        Die automatische Datenanbindung folgt.
+    </div>
+
+    <h2>Statistikbereiche</h2>
+
+    <div class="menu">
+
+        <div class="tile">
+            <div class="symbol">📊</div>
+            <h3>Dashboard</h3>
+            <p>Alle wichtigen Mannschaftsstatistiken auf einen Blick.</p>
+        </div>
+
+        <div class="tile">
+            <div class="symbol">👥</div>
+            <h3>Gesamtstatistik</h3>
+            <p>Übersicht über alle Spieler und ihre Leistungen.</p>
+        </div>
+
+        <div class="tile">
+            <div class="symbol">🎯</div>
+            <h3>Einzelstatistik</h3>
+            <p>Average, Siege, Niederlagen und Legs.</p>
+        </div>
+
+        <div class="tile">
+            <div class="symbol">🤝</div>
+            <h3>Doppelstatistik</h3>
+            <p>Persönliche Leistungen in Doppelbegegnungen.</p>
+        </div>
+
+        <div class="tile">
+            <div class="symbol">🏆</div>
+            <h3>Bestleistungen</h3>
+            <p>Highscores, Highfinishes, Shortgames und Bullfinishes.</p>
+        </div>
+
+        <div class="tile">
+            <div class="symbol">📋</div>
+            <h3>Spielberichte</h3>
+            <p>Alle Begegnungen aus Liga und Ligapokal.</p>
+        </div>
+
+        <div class="tile">
+            <div class="symbol">📈</div>
+            <h3>Spielerprofile</h3>
+            <p>Individuelle Statistiken und Leistungsentwicklung.</p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 Quernheim Bulls | BV 21 Stift Quernheim
+</footer>
+
+</body>
+</html>
