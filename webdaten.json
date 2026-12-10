@@ -1,0 +1,16 @@
+{
+  "verein": "Quernheim Bulls",
+  "saison": "2026/27",
+  "aktualisiert": "2026-12-10T21:01:49.777311+01:00",
+  "mannschaft": {
+    "spiele": 7,
+    "siege": 6,
+    "niederlagen": 1,
+    "unentschieden": 0,
+    "siegquote": 85.71,
+    "sets_gewonnen": 73,
+    "sets_verloren": 25,
+    "legs_gewonnen": 240,
+    "legs_verloren": 133
+  }
+}
