@@ -603,5 +603,66 @@ window.addEventListener("hashchange", () => {
 showPage(location.hash.substring(1) || "dashboard");
 </script>
 
+
+<script>
+async function ladeStatistik() {
+    try {
+        const response = await fetch(
+            "webdaten.json?t=" + Date.now(),
+            { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+            throw new Error("Statistik nicht verfügbar");
+        }
+
+        const daten = await response.json();
+        const m = daten.mannschaft;
+
+        const werte = [
+            m.spiele,
+            m.siege,
+            m.niederlagen,
+            m.siegquote.toLocaleString("de-DE", {
+                maximumFractionDigits: 2
+            }) + " %",
+            m.sets_gewonnen,
+            m.sets_verloren,
+            m.legs_gewonnen,
+            m.legs_verloren
+        ];
+
+        document.querySelectorAll(
+            "#dashboard .stat strong"
+        ).forEach((element, index) => {
+            element.textContent = werte[index] ?? "–";
+        });
+
+        const datum = new Date(daten.aktualisiert);
+
+        document.querySelector(".status").innerHTML =
+            '<span class="status-dot" ' +
+            'style="background:#22c55e"></span>' +
+            'Letzte Aktualisierung: ' +
+            datum.toLocaleString("de-DE", {
+                timeZone: "Europe/Berlin"
+            }) + " Uhr";
+
+        document.querySelector(
+            "#dashboard .notice"
+        ).textContent =
+            "Mannschaftsstatistik erfolgreich geladen. " +
+            "Liga und Ligapokal werden gemeinsam ausgewertet.";
+
+    } catch (fehler) {
+        console.error(fehler);
+
+        document.querySelector(".status").textContent =
+            "Statistik momentan nicht verfügbar.";
+    }
+}
+
+ladeStatistik();
+</script>
 </body>
 </html>
