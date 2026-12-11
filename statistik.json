@@ -1,7 +1,7 @@
 {
   "verein": "Quernheim Bulls",
   "saison": "2026/27",
-  "aktualisiert": "2026-12-11T03:25:35.415629+00:00",
+  "aktualisiert": "2026-12-11T14:22:38.974529+00:00",
   "mannschaft": {
     "spiele": 7,
     "siege": 6,
@@ -1083,30 +1083,6 @@
       "Bestes Shortgame": "-",
       "Bullfinishes": 0,
       "Höchstes Bullfinish": "-"
-    },
-    {
-      "Spieler": "Hinweis: Gesamtwerte basieren auf den erfassten Kategorien.",
-      "180er": null,
-      "Highscores 100-177": null,
-      "Bester Highscore": null,
-      "Highfinishes": null,
-      "Höchstes Finish": null,
-      "Shortgames": null,
-      "Bestes Shortgame": null,
-      "Bullfinishes": null,
-      "Höchstes Bullfinish": null
-    },
-    {
-      "Spieler": "Highscores 100-177 und Bullfinishes nur aus der Liga.",
-      "180er": null,
-      "Highscores 100-177": null,
-      "Bester Highscore": null,
-      "Highfinishes": null,
-      "Höchstes Finish": null,
-      "Shortgames": null,
-      "Bestes Shortgame": null,
-      "Bullfinishes": null,
-      "Höchstes Bullfinish": null
     }
   ],
   "spielberichte": [
