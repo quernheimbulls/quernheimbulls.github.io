@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-11T14:22:38.974529+00:00",
+  "aktualisiert": "2026-12-12T03:15:31.337169+00:00",
   "mannschaft": {
-    "spiele": 7,
-    "siege": 6,
+    "spiele": 8,
+    "siege": 7,
     "niederlagen": 1,
     "unentschieden": 0,
-    "siegquote": 85.71,
-    "sets_gewonnen": 73,
-    "sets_verloren": 25,
-    "legs_gewonnen": 240,
-    "legs_verloren": 133
+    "siegquote": 87.5,
+    "sets_gewonnen": 84,
+    "sets_verloren": 28,
+    "legs_gewonnen": 277,
+    "legs_verloren": 154
   }
 }

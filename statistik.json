@@ -1,17 +1,17 @@
 {
   "verein": "Quernheim Bulls",
   "saison": "2026/27",
-  "aktualisiert": "2026-12-11T14:22:38.974529+00:00",
+  "aktualisiert": "2026-12-12T03:15:31.337169+00:00",
   "mannschaft": {
-    "spiele": 7,
-    "siege": 6,
+    "spiele": 8,
+    "siege": 7,
     "niederlagen": 1,
     "unentschieden": 0,
-    "siegquote": 85.71,
-    "sets_gewonnen": 73,
-    "sets_verloren": 25,
-    "legs_gewonnen": 240,
-    "legs_verloren": 133
+    "siegquote": 87.5,
+    "sets_gewonnen": 84,
+    "sets_verloren": 28,
+    "legs_gewonnen": 277,
+    "legs_verloren": 154
   },
   "ranglisten": {
     "einzel_average": [
@@ -24,23 +24,19 @@
         "wert": 58.59
       },
       {
-        "spieler": "Erik Ketler",
-        "wert": 50.2
+        "spieler": "Thomas Usinger",
+        "wert": 49.62
       },
       {
         "spieler": "Eduard Koop",
-        "wert": 49.85
+        "wert": 49.43
       },
       {
-        "spieler": "Thomas Usinger",
-        "wert": 49.62
+        "spieler": "Erik Ketler",
+        "wert": 48.95
       }
     ],
     "doppel_average": [
-      {
-        "spieler": "Eduard Koop",
-        "wert": 55.1
-      },
       {
         "spieler": "Michael Ketler",
         "wert": 54.15
@@ -56,6 +52,10 @@
       {
         "spieler": "Thomas Usinger",
         "wert": 50.4
+      },
+      {
+        "spieler": "Eduard Koop",
+        "wert": 47.25
       }
     ],
     "einzel_siege": [
@@ -76,11 +76,19 @@
         "wert": 6
       },
       {
-        "spieler": "Dennis Koop",
-        "wert": 5
+        "spieler": "Rudolf Ens",
+        "wert": 6
       }
     ],
     "doppel_siege": [
+      {
+        "spieler": "Daniel Martens",
+        "wert": 3
+      },
+      {
+        "spieler": "Erik Ketler",
+        "wert": 3
+      },
       {
         "spieler": "Michael Ketler",
         "wert": 2
@@ -90,15 +98,7 @@
         "wert": 2
       },
       {
-        "spieler": "Johann Janzen",
-        "wert": 2
-      },
-      {
-        "spieler": "Rudolf Ens",
-        "wert": 2
-      },
-      {
-        "spieler": "Daniel Heckmann",
+        "spieler": "Eduard Koop",
         "wert": 2
       }
     ],
@@ -108,20 +108,20 @@
         "wert": 11
       },
       {
+        "spieler": "Eduard Koop",
+        "wert": 10
+      },
+      {
         "spieler": "Aleksandar Georgiev",
         "wert": 9
       },
       {
-        "spieler": "Eduard Koop",
-        "wert": 9
+        "spieler": "Rudolf Ens",
+        "wert": 8
       },
       {
-        "spieler": "Dietrich Martens",
+        "spieler": "Johann Janzen",
         "wert": 7
-      },
-      {
-        "spieler": "Daniel Heckmann",
-        "wert": 6
       }
     ],
     "gesamt_einsaetze": [
@@ -130,20 +130,20 @@
         "wert": 12
       },
       {
+        "spieler": "Eduard Koop",
+        "wert": 11
+      },
+      {
         "spieler": "Daniel Heckmann",
+        "wert": 10
+      },
+      {
+        "spieler": "Johann Janzen",
         "wert": 10
       },
       {
         "spieler": "Aleksandar Georgiev",
         "wert": 9
-      },
-      {
-        "spieler": "Eduard Koop",
-        "wert": 9
-      },
-      {
-        "spieler": "Johann Janzen",
-        "wert": 8
       }
     ]
   },
@@ -166,6 +166,23 @@
       "Bester Doppel-Average": 61.8
     },
     {
+      "Spieler": "Eduard Koop",
+      "Mannschaftseinsaetze": 5,
+      "Einzel": 9,
+      "Doppel": 2,
+      "Spiele gesamt": 11,
+      "Siege": 10,
+      "Niederlagen": 1,
+      "Siegquote": 0.9090909090909091,
+      "Legs gewonnen": 31,
+      "Legs verloren": 13,
+      "Legdifferenz": 18,
+      "Ø Einzel-Average": 49.43,
+      "Bester Einzel-Average": 54.1,
+      "Ø Doppel-Average": 47.25,
+      "Bester Doppel-Average": 55.1
+    },
+    {
       "Spieler": "Daniel Heckmann",
       "Mannschaftseinsaetze": 4,
       "Einzel": 7,
@@ -181,6 +198,23 @@
       "Bester Einzel-Average": 49.8,
       "Ø Doppel-Average": 42.7,
       "Bester Doppel-Average": 46.5
+    },
+    {
+      "Spieler": "Johann Janzen",
+      "Mannschaftseinsaetze": 5,
+      "Einzel": 7,
+      "Doppel": 3,
+      "Spiele gesamt": 10,
+      "Siege": 7,
+      "Niederlagen": 3,
+      "Siegquote": 0.7,
+      "Legs gewonnen": 25,
+      "Legs verloren": 13,
+      "Legdifferenz": 12,
+      "Ø Einzel-Average": 43.57,
+      "Bester Einzel-Average": 54.3,
+      "Ø Doppel-Average": 45.33,
+      "Bester Doppel-Average": 50.4
     },
     {
       "Spieler": "Aleksandar Georgiev",
@@ -200,55 +234,55 @@
       "Bester Doppel-Average": 61.8
     },
     {
-      "Spieler": "Eduard Koop",
+      "Spieler": "Daniel Martens",
       "Mannschaftseinsaetze": 4,
-      "Einzel": 8,
-      "Doppel": 1,
+      "Einzel": 6,
+      "Doppel": 3,
       "Spiele gesamt": 9,
-      "Siege": 9,
-      "Niederlagen": 0,
-      "Siegquote": 1,
-      "Legs gewonnen": 27,
-      "Legs verloren": 9,
-      "Legdifferenz": 18,
-      "Ø Einzel-Average": 49.85,
-      "Bester Einzel-Average": 54.1,
-      "Ø Doppel-Average": 55.1,
-      "Bester Doppel-Average": 55.1
+      "Siege": 6,
+      "Niederlagen": 3,
+      "Siegquote": 0.6666666666666666,
+      "Legs gewonnen": 21,
+      "Legs verloren": 17,
+      "Legdifferenz": 4,
+      "Ø Einzel-Average": 39.13,
+      "Bester Einzel-Average": 48.5,
+      "Ø Doppel-Average": 41.7,
+      "Bester Doppel-Average": 50.7
     },
     {
-      "Spieler": "Johann Janzen",
+      "Spieler": "Rudolf Ens",
+      "Mannschaftseinsaetze": 5,
+      "Einzel": 7,
+      "Doppel": 2,
+      "Spiele gesamt": 9,
+      "Siege": 8,
+      "Niederlagen": 1,
+      "Siegquote": 0.8888888888888888,
+      "Legs gewonnen": 24,
+      "Legs verloren": 10,
+      "Legdifferenz": 14,
+      "Ø Einzel-Average": 46.99,
+      "Bester Einzel-Average": 57.8,
+      "Ø Doppel-Average": 43.45,
+      "Bester Doppel-Average": 43.8
+    },
+    {
+      "Spieler": "Daniel Finn",
       "Mannschaftseinsaetze": 4,
-      "Einzel": 5,
-      "Doppel": 3,
+      "Einzel": 6,
+      "Doppel": 2,
       "Spiele gesamt": 8,
       "Siege": 6,
       "Niederlagen": 2,
       "Siegquote": 0.75,
-      "Legs gewonnen": 21,
-      "Legs verloren": 10,
-      "Legdifferenz": 11,
-      "Ø Einzel-Average": 44.22,
-      "Bester Einzel-Average": 54.3,
-      "Ø Doppel-Average": 45.33,
-      "Bester Doppel-Average": 50.4
-    },
-    {
-      "Spieler": "Daniel Martens",
-      "Mannschaftseinsaetze": 3,
-      "Einzel": 5,
-      "Doppel": 2,
-      "Spiele gesamt": 7,
-      "Siege": 4,
-      "Niederlagen": 3,
-      "Siegquote": 0.5714285714285714,
-      "Legs gewonnen": 15,
-      "Legs verloren": 14,
-      "Legdifferenz": 1,
-      "Ø Einzel-Average": 38.98,
-      "Bester Einzel-Average": 48.5,
-      "Ø Doppel-Average": 42.35,
-      "Bester Doppel-Average": 50.7
+      "Legs gewonnen": 19,
+      "Legs verloren": 13,
+      "Legdifferenz": 6,
+      "Ø Einzel-Average": 41.1,
+      "Bester Einzel-Average": 46.5,
+      "Ø Doppel-Average": 46.7,
+      "Bester Doppel-Average": 55.1
     },
     {
       "Spieler": "Dietrich Martens",
@@ -268,21 +302,21 @@
       "Bester Doppel-Average": 43.7
     },
     {
-      "Spieler": "Rudolf Ens",
+      "Spieler": "Erik Ketler",
       "Mannschaftseinsaetze": 4,
-      "Einzel": 5,
-      "Doppel": 2,
+      "Einzel": 4,
+      "Doppel": 3,
       "Spiele gesamt": 7,
       "Siege": 6,
       "Niederlagen": 1,
       "Siegquote": 0.8571428571428571,
-      "Legs gewonnen": 18,
-      "Legs verloren": 7,
-      "Legdifferenz": 11,
-      "Ø Einzel-Average": 48.88,
-      "Bester Einzel-Average": 57.8,
-      "Ø Doppel-Average": 43.45,
-      "Bester Doppel-Average": 43.8
+      "Legs gewonnen": 20,
+      "Legs verloren": 11,
+      "Legdifferenz": 9,
+      "Ø Einzel-Average": 48.95,
+      "Bester Einzel-Average": 60.4,
+      "Ø Doppel-Average": 40.77,
+      "Bester Doppel-Average": 42.5
     },
     {
       "Spieler": "Benjamin Olfert",
@@ -302,23 +336,6 @@
       "Bester Doppel-Average": 36.7
     },
     {
-      "Spieler": "Daniel Finn",
-      "Mannschaftseinsaetze": 3,
-      "Einzel": 4,
-      "Doppel": 2,
-      "Spiele gesamt": 6,
-      "Siege": 4,
-      "Niederlagen": 2,
-      "Siegquote": 0.6666666666666666,
-      "Legs gewonnen": 13,
-      "Legs verloren": 9,
-      "Legdifferenz": 4,
-      "Ø Einzel-Average": 41.25,
-      "Bester Einzel-Average": 46.5,
-      "Ø Doppel-Average": 46.7,
-      "Bester Doppel-Average": 55.1
-    },
-    {
       "Spieler": "Dennis Koop",
       "Mannschaftseinsaetze": 3,
       "Einzel": 5,
@@ -336,21 +353,21 @@
       "Bester Doppel-Average": 43.7
     },
     {
-      "Spieler": "Erik Ketler",
-      "Mannschaftseinsaetze": 3,
+      "Spieler": "Erkan Ciner",
+      "Mannschaftseinsaetze": 2,
       "Einzel": 3,
       "Doppel": 2,
       "Spiele gesamt": 5,
-      "Siege": 4,
-      "Niederlagen": 1,
-      "Siegquote": 0.8,
-      "Legs gewonnen": 14,
-      "Legs verloren": 8,
-      "Legdifferenz": 6,
-      "Ø Einzel-Average": 50.2,
-      "Bester Einzel-Average": 60.4,
-      "Ø Doppel-Average": 40.95,
-      "Bester Doppel-Average": 42.5
+      "Siege": 2,
+      "Niederlagen": 3,
+      "Siegquote": 0.4,
+      "Legs gewonnen": 9,
+      "Legs verloren": 12,
+      "Legdifferenz": -3,
+      "Ø Einzel-Average": 36.27,
+      "Bester Einzel-Average": 39.3,
+      "Ø Doppel-Average": 38.05,
+      "Bester Doppel-Average": 39.4
     },
     {
       "Spieler": "Thomas Usinger",
@@ -387,6 +404,23 @@
       "Bester Doppel-Average": 38.3
     },
     {
+      "Spieler": "Alex Altergot",
+      "Mannschaftseinsaetze": 2,
+      "Einzel": 4,
+      "Doppel": 0,
+      "Spiele gesamt": 4,
+      "Siege": 3,
+      "Niederlagen": 1,
+      "Siegquote": 0.75,
+      "Legs gewonnen": 10,
+      "Legs verloren": 5,
+      "Legdifferenz": 5,
+      "Ø Einzel-Average": 37.15,
+      "Bester Einzel-Average": 46.5,
+      "Ø Doppel-Average": null,
+      "Bester Doppel-Average": null
+    },
+    {
       "Spieler": "Gökhan Colban",
       "Mannschaftseinsaetze": 2,
       "Einzel": 3,
@@ -402,40 +436,6 @@
       "Bester Einzel-Average": 49.3,
       "Ø Doppel-Average": 50.7,
       "Bester Doppel-Average": 50.7
-    },
-    {
-      "Spieler": "Erkan Cinar",
-      "Mannschaftseinsaetze": 1,
-      "Einzel": 2,
-      "Doppel": 1,
-      "Spiele gesamt": 3,
-      "Siege": 1,
-      "Niederlagen": 2,
-      "Siegquote": 0.3333333333333333,
-      "Legs gewonnen": 4,
-      "Legs verloren": 8,
-      "Legdifferenz": -4,
-      "Ø Einzel-Average": 37.35,
-      "Bester Einzel-Average": 39.3,
-      "Ø Doppel-Average": 36.7,
-      "Bester Doppel-Average": 36.7
-    },
-    {
-      "Spieler": "Alex Altergot",
-      "Mannschaftseinsaetze": 1,
-      "Einzel": 2,
-      "Doppel": 0,
-      "Spiele gesamt": 2,
-      "Siege": 1,
-      "Niederlagen": 1,
-      "Siegquote": 0.5,
-      "Legs gewonnen": 4,
-      "Legs verloren": 5,
-      "Legdifferenz": -1,
-      "Ø Einzel-Average": 31.25,
-      "Bester Einzel-Average": 33.9,
-      "Ø Doppel-Average": null,
-      "Bester Doppel-Average": null
     },
     {
       "Spieler": "Jakob Ketler",
@@ -481,30 +481,6 @@
       "Bester Average": 66.3
     },
     {
-      "Spieler": "Erik Ketler",
-      "Spiele": 3,
-      "Siege": 2,
-      "Niederlagen": 1,
-      "Siegquote": 0.6666666666666666,
-      "Legs gewonnen": 8,
-      "Legs verloren": 6,
-      "Legdifferenz": 2,
-      "Ø Average": 50.2,
-      "Bester Average": 60.4
-    },
-    {
-      "Spieler": "Eduard Koop",
-      "Spiele": 8,
-      "Siege": 8,
-      "Niederlagen": 0,
-      "Siegquote": 1,
-      "Legs gewonnen": 24,
-      "Legs verloren": 8,
-      "Legdifferenz": 16,
-      "Ø Average": 49.85,
-      "Bester Average": 54.1
-    },
-    {
       "Spieler": "Thomas Usinger",
       "Spiele": 4,
       "Siege": 2,
@@ -517,16 +493,28 @@
       "Bester Average": 53.6
     },
     {
-      "Spieler": "Rudolf Ens",
-      "Spiele": 5,
-      "Siege": 4,
+      "Spieler": "Eduard Koop",
+      "Spiele": 9,
+      "Siege": 8,
       "Niederlagen": 1,
-      "Siegquote": 0.8,
-      "Legs gewonnen": 12,
-      "Legs verloren": 5,
-      "Legdifferenz": 7,
-      "Ø Average": 48.88,
-      "Bester Average": 57.8
+      "Siegquote": 0.8888888888888888,
+      "Legs gewonnen": 25,
+      "Legs verloren": 11,
+      "Legdifferenz": 14,
+      "Ø Average": 49.43,
+      "Bester Average": 54.1
+    },
+    {
+      "Spieler": "Erik Ketler",
+      "Spiele": 4,
+      "Siege": 3,
+      "Niederlagen": 1,
+      "Siegquote": 0.75,
+      "Legs gewonnen": 11,
+      "Legs verloren": 7,
+      "Legdifferenz": 4,
+      "Ø Average": 48.95,
+      "Bester Average": 60.4
     },
     {
       "Spieler": "Dennis Koop",
@@ -553,6 +541,18 @@
       "Bester Average": 53
     },
     {
+      "Spieler": "Rudolf Ens",
+      "Spiele": 7,
+      "Siege": 6,
+      "Niederlagen": 1,
+      "Siegquote": 0.8571428571428571,
+      "Legs gewonnen": 18,
+      "Legs verloren": 8,
+      "Legdifferenz": 10,
+      "Ø Average": 46.99,
+      "Bester Average": 57.8
+    },
+    {
       "Spieler": "Benjamin Olfert",
       "Spiele": 5,
       "Siege": 4,
@@ -566,14 +566,14 @@
     },
     {
       "Spieler": "Johann Janzen",
-      "Spiele": 5,
-      "Siege": 4,
-      "Niederlagen": 1,
-      "Siegquote": 0.8,
-      "Legs gewonnen": 14,
-      "Legs verloren": 4,
-      "Legdifferenz": 10,
-      "Ø Average": 44.22,
+      "Spiele": 7,
+      "Siege": 5,
+      "Niederlagen": 2,
+      "Siegquote": 0.7142857142857143,
+      "Legs gewonnen": 18,
+      "Legs verloren": 7,
+      "Legdifferenz": 11,
+      "Ø Average": 43.57,
       "Bester Average": 54.3
     },
     {
@@ -590,26 +590,26 @@
     },
     {
       "Spieler": "Daniel Finn",
-      "Spiele": 4,
-      "Siege": 3,
+      "Spiele": 6,
+      "Siege": 5,
       "Niederlagen": 1,
-      "Siegquote": 0.75,
-      "Legs gewonnen": 10,
-      "Legs verloren": 5,
-      "Legdifferenz": 5,
-      "Ø Average": 41.25,
+      "Siegquote": 0.8333333333333334,
+      "Legs gewonnen": 16,
+      "Legs verloren": 9,
+      "Legdifferenz": 7,
+      "Ø Average": 41.1,
       "Bester Average": 46.5
     },
     {
       "Spieler": "Daniel Martens",
-      "Spiele": 5,
-      "Siege": 2,
+      "Spiele": 6,
+      "Siege": 3,
       "Niederlagen": 3,
-      "Siegquote": 0.4,
-      "Legs gewonnen": 9,
-      "Legs verloren": 11,
-      "Legdifferenz": -2,
-      "Ø Average": 38.98,
+      "Siegquote": 0.5,
+      "Legs gewonnen": 12,
+      "Legs verloren": 12,
+      "Legdifferenz": 0,
+      "Ø Average": 39.13,
       "Bester Average": 48.5
     },
     {
@@ -625,28 +625,28 @@
       "Bester Average": 49.3
     },
     {
-      "Spieler": "Erkan Cinar",
-      "Spiele": 2,
-      "Siege": 1,
+      "Spieler": "Alex Altergot",
+      "Spiele": 4,
+      "Siege": 3,
       "Niederlagen": 1,
-      "Siegquote": 0.5,
-      "Legs gewonnen": 4,
+      "Siegquote": 0.75,
+      "Legs gewonnen": 10,
       "Legs verloren": 5,
-      "Legdifferenz": -1,
-      "Ø Average": 37.35,
-      "Bester Average": 39.3
+      "Legdifferenz": 5,
+      "Ø Average": 37.15,
+      "Bester Average": 46.5
     },
     {
-      "Spieler": "Alex Altergot",
-      "Spiele": 2,
+      "Spieler": "Erkan Ciner",
+      "Spiele": 3,
       "Siege": 1,
-      "Niederlagen": 1,
-      "Siegquote": 0.5,
-      "Legs gewonnen": 4,
-      "Legs verloren": 5,
-      "Legdifferenz": -1,
-      "Ø Average": 31.25,
-      "Bester Average": 33.9
+      "Niederlagen": 2,
+      "Siegquote": 0.3333333333333333,
+      "Legs gewonnen": 6,
+      "Legs verloren": 8,
+      "Legdifferenz": -2,
+      "Ø Average": 36.27,
+      "Bester Average": 39.3
     },
     {
       "Spieler": "Thomas Wilms",
@@ -662,18 +662,6 @@
     }
   ],
   "doppelstatistik": [
-    {
-      "Spieler": "Eduard Koop",
-      "Spiele": 1,
-      "Siege": 1,
-      "Niederlagen": 0,
-      "Siegquote": 1,
-      "Legs gewonnen": 3,
-      "Legs verloren": 1,
-      "Legdifferenz": 2,
-      "Ø Average": 55.1,
-      "Bester Average": 55.1
-    },
     {
       "Spieler": "Michael Ketler",
       "Spiele": 2,
@@ -721,6 +709,18 @@
       "Legdifferenz": -2,
       "Ø Average": 50.4,
       "Bester Average": 50.4
+    },
+    {
+      "Spieler": "Eduard Koop",
+      "Spiele": 2,
+      "Siege": 2,
+      "Niederlagen": 0,
+      "Siegquote": 1,
+      "Legs gewonnen": 6,
+      "Legs verloren": 2,
+      "Legdifferenz": 4,
+      "Ø Average": 47.25,
+      "Bester Average": 55.1
     },
     {
       "Spieler": "Daniel Finn",
@@ -795,18 +795,6 @@
       "Bester Average": 46.5
     },
     {
-      "Spieler": "Daniel Martens",
-      "Spiele": 2,
-      "Siege": 2,
-      "Niederlagen": 0,
-      "Siegquote": 1,
-      "Legs gewonnen": 6,
-      "Legs verloren": 3,
-      "Legdifferenz": 3,
-      "Ø Average": 42.35,
-      "Bester Average": 50.7
-    },
-    {
       "Spieler": "Jakob Ketler",
       "Spiele": 1,
       "Siege": 0,
@@ -819,31 +807,43 @@
       "Bester Average": 42.2
     },
     {
-      "Spieler": "Erik Ketler",
-      "Spiele": 2,
-      "Siege": 2,
+      "Spieler": "Daniel Martens",
+      "Spiele": 3,
+      "Siege": 3,
       "Niederlagen": 0,
       "Siegquote": 1,
-      "Legs gewonnen": 6,
-      "Legs verloren": 2,
+      "Legs gewonnen": 9,
+      "Legs verloren": 5,
       "Legdifferenz": 4,
-      "Ø Average": 40.95,
+      "Ø Average": 41.7,
+      "Bester Average": 50.7
+    },
+    {
+      "Spieler": "Erik Ketler",
+      "Spiele": 3,
+      "Siege": 3,
+      "Niederlagen": 0,
+      "Siegquote": 1,
+      "Legs gewonnen": 9,
+      "Legs verloren": 4,
+      "Legdifferenz": 5,
+      "Ø Average": 40.77,
       "Bester Average": 42.5
     },
     {
-      "Spieler": "Benjamin Olfert",
-      "Spiele": 1,
-      "Siege": 0,
+      "Spieler": "Erkan Ciner",
+      "Spiele": 2,
+      "Siege": 1,
       "Niederlagen": 1,
-      "Siegquote": 0,
-      "Legs gewonnen": 0,
-      "Legs verloren": 3,
-      "Legdifferenz": -3,
-      "Ø Average": 36.7,
-      "Bester Average": 36.7
+      "Siegquote": 0.5,
+      "Legs gewonnen": 3,
+      "Legs verloren": 4,
+      "Legdifferenz": -1,
+      "Ø Average": 38.05,
+      "Bester Average": 39.4
     },
     {
-      "Spieler": "Erkan Cinar",
+      "Spieler": "Benjamin Olfert",
       "Spiele": 1,
       "Siege": 0,
       "Niederlagen": 1,
@@ -883,8 +883,8 @@
     {
       "Spieler": "Alex Altergot",
       "180er": 0,
-      "Highscores 100-177": 0,
-      "Bester Highscore": "-",
+      "Highscores 100-177": 1,
+      "Bester Highscore": 100,
       "Highfinishes": 0,
       "Höchstes Finish": "-",
       "Shortgames": 0,
@@ -907,7 +907,7 @@
     {
       "Spieler": "Daniel Finn",
       "180er": 1,
-      "Highscores 100-177": 6,
+      "Highscores 100-177": 15,
       "Bester Highscore": 180,
       "Highfinishes": 0,
       "Höchstes Finish": "-",
@@ -931,7 +931,7 @@
     {
       "Spieler": "Daniel Martens",
       "180er": 0,
-      "Highscores 100-177": 15,
+      "Highscores 100-177": 18,
       "Bester Highscore": 164,
       "Highfinishes": 1,
       "Höchstes Finish": 164,
@@ -966,9 +966,9 @@
     },
     {
       "Spieler": "Eduard Koop",
-      "180er": 0,
-      "Highscores 100-177": 27,
-      "Bester Highscore": 140,
+      "180er": 1,
+      "Highscores 100-177": 29,
+      "Bester Highscore": 180,
       "Highfinishes": 3,
       "Höchstes Finish": 109,
       "Shortgames": 0,
@@ -979,7 +979,7 @@
     {
       "Spieler": "Erik Ketler",
       "180er": 0,
-      "Highscores 100-177": 6,
+      "Highscores 100-177": 10,
       "Bester Highscore": 140,
       "Highfinishes": 0,
       "Höchstes Finish": "-",
@@ -989,9 +989,9 @@
       "Höchstes Bullfinish": "-"
     },
     {
-      "Spieler": "Erkan Cinar",
+      "Spieler": "Erkan Ciner",
       "180er": 0,
-      "Highscores 100-177": 3,
+      "Highscores 100-177": 5,
       "Bester Highscore": 125,
       "Highfinishes": 0,
       "Höchstes Finish": "-",
@@ -1027,7 +1027,7 @@
     {
       "Spieler": "Johann Janzen",
       "180er": 0,
-      "Highscores 100-177": 10,
+      "Highscores 100-177": 14,
       "Bester Highscore": 140,
       "Highfinishes": 0,
       "Höchstes Finish": "-",
@@ -1051,7 +1051,7 @@
     {
       "Spieler": "Rudolf Ens",
       "180er": 0,
-      "Highscores 100-177": 6,
+      "Highscores 100-177": 10,
       "Bester Highscore": 140,
       "Highfinishes": 0,
       "Höchstes Finish": "-",
@@ -1169,6 +1169,18 @@
       "Legs verloren": 12,
       "Ergebnis": "Sieg",
       "Datum": "2026-12-01T19:00:00"
+    },
+    {
+      "Wettbewerb": "Liga",
+      "Spieltag": 8,
+      "Gegner": "SC Enger 13/53 III",
+      "Heim/Auswärts": "Heim",
+      "Sets gewonnen": 11,
+      "Sets verloren": 3,
+      "Legs gewonnen": 37,
+      "Legs verloren": 21,
+      "Ergebnis": "Sieg",
+      "Datum": "2026-12-11T19:00:00"
     }
   ],
   "spielerdaten": [
@@ -2019,7 +2031,7 @@
       "spielort": "Auswärts",
       "gegner": "TuS Langenheide",
       "spielnummer": 5,
-      "spieler": "Erkan Cinar & Benjamin Olfert",
+      "spieler": "Erkan Ciner & Benjamin Olfert",
       "spielart": "Doppel",
       "average": 36.7,
       "legs_gewonnen": 0,
@@ -2047,7 +2059,7 @@
       "spielort": "Auswärts",
       "gegner": "TuS Langenheide",
       "spielnummer": 7,
-      "spieler": "Erkan Cinar",
+      "spieler": "Erkan Ciner",
       "spielart": "Einzel",
       "average": 35.4,
       "legs_gewonnen": 1,
@@ -2103,7 +2115,7 @@
       "spielort": "Auswärts",
       "gegner": "TuS Langenheide",
       "spielnummer": 11,
-      "spieler": "Erkan Cinar",
+      "spieler": "Erkan Ciner",
       "spielart": "Einzel",
       "average": 39.3,
       "legs_gewonnen": 3,
@@ -2542,6 +2554,202 @@
       "average": 38.2,
       "legs_gewonnen": 3,
       "legs_verloren": 0,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 1,
+      "spieler": "Daniel Martens",
+      "spielart": "Einzel",
+      "average": 39.9,
+      "legs_gewonnen": 3,
+      "legs_verloren": 1,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 2,
+      "spieler": "Eduard Koop",
+      "spielart": "Einzel",
+      "average": 46.1,
+      "legs_gewonnen": 1,
+      "legs_verloren": 3,
+      "sieg": false
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 3,
+      "spieler": "Daniel Finn",
+      "spielart": "Einzel",
+      "average": 43.6,
+      "legs_gewonnen": 3,
+      "legs_verloren": 2,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 4,
+      "spieler": "Rudolf Ens",
+      "spielart": "Einzel",
+      "average": 41.1,
+      "legs_gewonnen": 3,
+      "legs_verloren": 1,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 5,
+      "spieler": "Erik Ketler & Daniel Martens",
+      "spielart": "Doppel",
+      "average": 40.4,
+      "legs_gewonnen": 3,
+      "legs_verloren": 2,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 6,
+      "spieler": "Erkan Ciner",
+      "spielart": "Einzel",
+      "average": 34.1,
+      "legs_gewonnen": 2,
+      "legs_verloren": 3,
+      "sieg": false
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 7,
+      "spieler": "Alex Altergot",
+      "spielart": "Einzel",
+      "average": 39.6,
+      "legs_gewonnen": 3,
+      "legs_verloren": 0,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 8,
+      "spieler": "Johann Janzen",
+      "spielart": "Einzel",
+      "average": 40.1,
+      "legs_gewonnen": 1,
+      "legs_verloren": 3,
+      "sieg": false
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 9,
+      "spieler": "Rudolf Ens",
+      "spielart": "Einzel",
+      "average": 43.4,
+      "legs_gewonnen": 3,
+      "legs_verloren": 2,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 10,
+      "spieler": "Eduard Koop & Erkan Ciner",
+      "spielart": "Doppel",
+      "average": 39.4,
+      "legs_gewonnen": 3,
+      "legs_verloren": 1,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 11,
+      "spieler": "Erik Ketler",
+      "spielart": "Einzel",
+      "average": 45.2,
+      "legs_gewonnen": 3,
+      "legs_verloren": 1,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 12,
+      "spieler": "Johann Janzen",
+      "spielart": "Einzel",
+      "average": 43.8,
+      "legs_gewonnen": 3,
+      "legs_verloren": 0,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 13,
+      "spieler": "Alex Altergot",
+      "spielart": "Einzel",
+      "average": 46.5,
+      "legs_gewonnen": 3,
+      "legs_verloren": 0,
+      "sieg": true
+    },
+    {
+      "wettbewerb": "Liga",
+      "spieltag": 8,
+      "datum": "2026-12-11T19:00:00",
+      "spielort": "Heim",
+      "gegner": "SC Enger 13/53 III",
+      "spielnummer": 14,
+      "spieler": "Daniel Finn",
+      "spielart": "Einzel",
+      "average": 38.0,
+      "legs_gewonnen": 3,
+      "legs_verloren": 2,
       "sieg": true
     }
   ]
